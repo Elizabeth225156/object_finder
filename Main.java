@@ -18,7 +18,7 @@ public class Main {
 
         Scanner scanner = new Scanner(System.in);
 
-        System.out.print("Enter a sky object: ");
+        System.out.print("Enter a sky object (301 for Moon): ");
         String obj = scanner.nextLine().strip();
 
         if (obj.isEmpty()) {
